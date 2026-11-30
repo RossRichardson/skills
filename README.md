@@ -7,6 +7,7 @@ Reusable agent skills organized under `skills/`, each in its own self-contained 
 | Skill | Description |
 | --- | --- |
 | [`review-by-questioning`](skills/review-by-questioning/SKILL.md) | Review PR claims through one to three focused plain-language questions, verify the answers against evidence, and uncover implementation gaps. Includes question families, calibration cases, an evaluation protocol, and an offline ranking helper. |
+| [`audit-state-machines`](skills/audit-state-machines/SKILL.md) | Audit a codebase or subsystem to map its explicit and implicit state machines, prove reachable invalid states or transitions with minimal failing tests, and group confirmed bugs into prioritized draft issues. |
 
 ## Installation
 

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Audit State Machines"
+  short_description: "Map state machines, prove reachable invalid transitions, and draft grouped issues"
+  default_prompt: "Use $audit-state-machines to map explicit and implicit state machines, prove reachable invalid states or transitions with minimal failing tests, and group confirmed bugs into prioritized draft issues."
+policy:
+  allow_implicit_invocation: false
