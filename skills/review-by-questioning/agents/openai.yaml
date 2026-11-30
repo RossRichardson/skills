@@ -1,0 +1,4 @@
+interface:
+  display_name: "Question-led Review"
+  short_description: "Probe PR claims with a few grounded review questions"
+  default_prompt: "Use $review-by-questioning to examine this PR through one to three focused questions and verify the answers against evidence."

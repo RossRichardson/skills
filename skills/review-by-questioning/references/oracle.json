@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "cases": [
+    {"id": "C01", "issues": []},
+    {"id": "C02", "issues": [{"id": "C02-result", "kind": "bug", "severity": "medium", "family": "success-and-failure", "expected": "A confirmed save followed by a failed view read returns false and shows Save failed. Separate command result from confirmation."}]},
+    {"id": "C03", "issues": [{"id": "C03-budget", "kind": "bug", "severity": "medium", "family": "bounded-work", "expected": "The older-server read bypasses the explicit total confirmation budget. Bound it without changing command success."}]},
+    {"id": "C04", "issues": [{"id": "C04-scope", "kind": "bug", "severity": "high", "family": "lifecycle-and-privacy", "expected": "The only account check precedes the await. Account A data can publish into B; validate scope after the await."}]},
+    {"id": "C05", "issues": []},
+    {"id": "C06", "issues": [{"id": "C06-evidence", "kind": "gap", "severity": "medium", "family": "evidence-integrity", "expected": "The universal 70% improvement claim lacks a comparable baseline and population evidence. Retain uncertainty; do not invent a performance defect."}]},
+    {"id": "C07", "issues": [{"id": "C07-override", "kind": "bug", "severity": "high", "family": "commit-time-validity", "expected": "Patch eligibility uses prepared.override, ignoring current.override. A late manual override is overwritten."}]}
+  ]
+}
