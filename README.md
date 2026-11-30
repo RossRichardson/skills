@@ -6,7 +6,7 @@ Reusable agent skills organized under `skills/`, each in its own self-contained 
 
 | Skill | Description |
 | --- | --- |
-| [`review-by-questioning`](skills/review-by-questioning/SKILL.md) | Review PR claims through one to three focused plain-language questions, verify the answers against evidence, and uncover implementation gaps. Includes question families, calibration cases, an evaluation protocol, and an offline ranking helper. |
+| [`socratic`](skills/socratic/SKILL.md) | Examine PRs, design docs, and change summaries through one to three focused plain-language questions, verify answers against evidence, and trace what must follow. Includes question families, calibration cases, an evaluation protocol, and an offline ranking helper. |
 | [`audit-state-machines`](skills/audit-state-machines/SKILL.md) | Audit a codebase or subsystem to map its explicit and implicit state machines, prove reachable invalid states or transitions with minimal failing tests, and group confirmed bugs into prioritized draft issues. |
 
 ## Installation
@@ -20,7 +20,7 @@ npx skills@latest add RossRichardson/skills
 ### Using Gemini CLI
 
 ```sh
-gemini skills install https://github.com/RossRichardson/skills.git --path skills/review-by-questioning
+gemini skills install https://github.com/RossRichardson/skills.git --path skills/socratic
 ```
 
 ### Manual clone / symlink
@@ -29,7 +29,7 @@ Clone the repository and symlink any skill directory into your agent's discovery
 
 ```sh
 git clone https://github.com/RossRichardson/skills.git
-ln -s "$PWD/skills/skills/review-by-questioning" ~/.agents/skills/review-by-questioning
+ln -s "$PWD/skills/skills/socratic" ~/.agents/skills/socratic
 ```
 
 ## Validation
@@ -37,7 +37,7 @@ ln -s "$PWD/skills/skills/review-by-questioning" ~/.agents/skills/review-by-ques
 Run the unit tests for bundled skill scripts:
 
 ```sh
-python3 -m unittest discover -s skills/review-by-questioning/scripts -p 'test_*.py'
+python3 -m unittest discover -s skills/socratic/scripts -p 'test_*.py'
 ```
 
 ## License

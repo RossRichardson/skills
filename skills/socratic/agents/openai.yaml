@@ -1,0 +1,4 @@
+interface:
+  display_name: "Socratic"
+  short_description: "Probe PR and design claims with a few grounded questions"
+  default_prompt: "Use $socratic to examine this change through one to three focused questions and verify the answers against evidence."
